@@ -1,70 +1,61 @@
-# Getting Started with Create React App
+ShareDrop 🚀
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Live Demo: https://file-drop-87c3a.web.app/
 
-## Available Scripts
+📝 About the Project
 
-In the project directory, you can run:
+ShareDrop is a real-time web application designed to make file sharing between devices and users as fast as possible. It eliminates the need for sending emails or using bulky cloud storage for quick transfers. Users can create virtual "rooms" where they can drag and drop files that are instantly visible and downloadable by anyone else in that room.
 
-### `npm start`
+🌟 Key Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Real-Time Online Sharing: Multiple users can join a room via a 6-digit code and see file uploads instantly.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Direct Join Links: One-click shareable URLs that bypass the need to manually enter a room code.
 
-### `npm test`
+Offline Mode: A dedicated space for personal file management that saves data locally in the browser without requiring internet.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Interactive UI: Features a drag-and-drop zone, file browsing, and instant previews for images and text.
 
-### `npm run build`
+Mobile Responsive: Designed to work perfectly on smartphones, tablets, and desktops.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+🛠️ Tech Stack
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Frontend: React.js (Hooks, Functional Components)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Real-Time Database: Firebase Firestore (for instant synchronization between users)
 
-### `npm run eject`
+Authentication: Firebase Anonymous Authentication (allows users to join without creating accounts)
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Storage & Logic: Browser localStorage (for Offline Mode) and FileReader API (for file processing)
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Styling: Custom CSS with a modern, dark-themed UI and Glassmorphism effects.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Deployment: Firebase Hosting
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+🚀 How to Run Locally
 
-## Learn More
+Clone the project:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+git clone [https://github.com/your-username/share-drop-app.git](https://github.com/your-username/share-drop-app.git)
+cd share-drop-app
 
-To learn React, check out the [React documentation](https://reactjs.org/).
 
-### Code Splitting
+Install dependencies:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+npm install
 
-### Analyzing the Bundle Size
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Start the development server:
 
-### Making a Progressive Web App
+npm start
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
 
-### Advanced Configuration
+📦 Deployment Instructions
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+To push updates to the live site:
 
-### Deployment
+Run npm run build
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+Run firebase deploy
 
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Check out the live app here: https://file-drop-87c3a.web.app/
